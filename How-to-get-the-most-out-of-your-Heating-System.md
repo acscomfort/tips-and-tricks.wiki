@@ -1,0 +1,8 @@
+If heating your home is seriously expensive, then you're going to want follow our these tips to get the best from your heating system and achieve cheaper your energy bills:
+
+When selecting an efficient heater system, look for the Energy Star label and Energy Factor rating. The higher EF is better, but note that this rating works best when comparing the same type of heater. [Emergency AC service in Richmond](http://acscomfort.com/services/heating-repair)
+Check your windows and doors for gaps and holes that allow heat to escape and make your home drafty and less comfortable. Consider replacing your old windows with energy-efficient windows. These windows are far more cost effective, as evidenced by your lower heating and cooling bills.
+Consider replacing heating systems that are more than 20 years old. Modern versions can cut heating costs by 15 to 25 percent.
+Heat the rooms you frequent the most. Depending on your heat source, you can also save by not heating up the bedrooms during the day but instead heating the living room and kitchen higher if that’s where your family spends most of their time from 3- 9 pm, Emergency air conditioning service in Katy.
+Have a HVAC professional do a bi-yearly check up on your heating system. If you live in Texas and in one of these cities: Sugar Land, Katy, Pearland, Richmond or Missouri City areas, for [Air conditioning AC HVAC service in Pearland Texas](http://acscomfort.com), you can contact companies such as ACS Absolute Comfort System to schedule an in-home free checking and free consultant service for your heating system.
+![](https://c1.staticflickr.com/5/4315/36134529226_3091848ebb_z.jpg)
