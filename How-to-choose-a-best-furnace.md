@@ -2,7 +2,7 @@ Central heating system provides warmth to the whole interior of a building. A ce
 
 A furnace works by blowing heated air through system of air ducts that deliver the warm air to room radiators or convectors. Obviously, furnace is one of the best important equipment in heating system. How to choose a best furnace?
 
-![](https:////c1.staticflickr.com/5/4300/36149617661_f5822cddb2.jpg)
+![](//c1.staticflickr.com/5/4300/36149617661_f5822cddb2.jpg)
 
 Size
 
